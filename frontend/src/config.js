@@ -2,6 +2,6 @@ export default {
   url: import.meta.env.VITE_BACKEND_URL,
   demo: import.meta.env.VITE_DEMO === 'true',
   appName: import.meta.env.VITE_SITE_TITLE || 'Gayatri',
-  brand: import.meta.env.VITE_SITE_BRAND || 'Honeyside',
+  brand: import.meta.env.VITE_SITE_BRAND || 'Gayatri',
   showCredits: import.meta.env.VITE_SHOW_CREDITS === 'true',
 };

@@ -12,7 +12,7 @@ function Welcome() {
   return (
     <div className="content uk-flex uk-flex-column">
       <TopBar back={back} />
-      <div className="content uk-flex uk-flex-center uk-flex-middle uk-flex-column">
+      <div className="content uk-flex uk-flex-center uk-flex-middle uk-flex-column" style={{backgroundColor: '#eaf3ff'}}>
         <div className="welcome uk-flex uk-flex-bottom">
           {user.firstName}
           {' '}

@@ -79,7 +79,7 @@ function Conversation() {
   }
 
   return (
-    <div className="content uk-flex uk-flex-column uk-flex-between">
+    <div className="content uk-flex uk-flex-column uk-flex-between" style={{backgroundColor: '#eaf3ff'}}>
       <TopBar back={back} loading={loading} />
       {loading && <Loading />}
       {error && <Error />}

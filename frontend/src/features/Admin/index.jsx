@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useGlobal } from 'reactn';
-import DataTable from 'react-data-table-component';
+import DataTable, { createTheme } from 'react-data-table-component';
 import { FiSearch } from 'react-icons/fi';
 import TopBar from './components/TopBar';
 import BottomBar from './components/BottomBar';
@@ -92,6 +92,29 @@ function Admin() {
     username: user.username,
   }));
 
+  const customStyles = {
+    rows: {
+      style: {
+        backgroundColor: '#eaf3ff',
+      },
+    },
+    headCells: {
+      style: {
+        backgroundColor: '#eaf3ff',
+      },
+    },
+    header: {
+      style: {
+        backgroundColor: '#eaf3ff',
+      },
+    },
+    pagination: {
+      style: {
+        backgroundColor: '#eaf3ff',
+      },
+    },
+  };
+
   return (
     <div className="admin content uk-flex uk-flex-column">
       <TopBar back={back} />
@@ -104,8 +127,8 @@ function Admin() {
         </div>
       </div>
       <div className="content uk-flex uk-flex-center uk-flex-middle uk-flex-column">
-        <div className="data-table" style={{ background: '#fff' }}>
-          <div className="data-create">
+        <div className="data-table">
+          <div className="data-create" style={{backgroundColor: '#eaf3ff'}}>
             <button className="uk-margin-small uk-button uk-button-honey" onClick={() => setPopup('create')}>
               Create
             </button>
@@ -117,6 +140,7 @@ function Admin() {
             defaultSortField="title"
             pagination
             paginationPerPage={20}
+            customStyles={customStyles}
           />
         </div>
       </div>
